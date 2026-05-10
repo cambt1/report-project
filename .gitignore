@@ -1,0 +1,58 @@
+# ======================
+# Python
+# ======================
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+# Python cache files
+**/__pycache__/
+*.py[cod]
+
+# Virtualenv remnants
+backend/pyvenv.cfg
+
+# ======================
+# Environment/Secret
+# ======================
+backend/.env
+frontend/.env.*
+backend/app/credentials/
+backend/app/credentials/credentials.json
+
+# =========================
+# Next.js / Node
+# =========================
+frontend/node_modules/
+frontend/.next/
+# 정적 export 결과물
+frontend/out/
+
+# npm debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ======================
+# PyCharm / IDE
+# ======================
+.idea/
+.vscode/
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# Keys
+# ======================
+*.pem
+*.key

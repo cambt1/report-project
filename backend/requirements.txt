@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy>=2.0
+pymysql
+pydantic
+pydantic_settings
+python-dotenv
+pytest
+httpx
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+pandas
